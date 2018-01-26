@@ -5,7 +5,7 @@
 * Activities visual (REACH: honeycomb) INCOMPLETE
 * Go Button INCOMPLETE
 
-**Search Algorithm ** INCOMPLETE
+**Search Algorithm** INCOMPLETE
 *How the results of your activities survey are processed (i.e. displays number 1st, 2nd, 3rd country of your 1st, 2nd, 3rd activities picked) INCOMPLETE
 
 
