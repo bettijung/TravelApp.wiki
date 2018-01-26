@@ -18,6 +18,13 @@
 
 
 
+1. Sygic maps or google maps
+2. Display location with click function(that leads to activity list) or all activities displayed as pins on map
+3. If Sygic maps then what 2nd API
+4. What should secondary API be?
+
+
+
 
 
 
