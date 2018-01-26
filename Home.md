@@ -7,6 +7,7 @@
 
 **Search Algorithm** INCOMPLETE
 *How the results of your activities survey are processed (i.e. displays number 1st, 2nd, 3rd country of your 1st, 2nd, 3rd activities picked) INCOMPLETE
+**ANSWER: One activity and one randomly selected city from the index**
 
 
 **Second page/state:** INCOMPLETE
