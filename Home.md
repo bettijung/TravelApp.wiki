@@ -24,10 +24,10 @@
 4. What should secondary API be?
 
 
-**Minimum Viable product
-input box for activity
-ajax query to sygic for activity
-console log results of query (results lead with activity entered)**
+**Minimum Viable product**
+1. input box for activity
+2. ajax query to sygic for activity
+3. console log results of query (results lead with activity entered)
 
 
 
