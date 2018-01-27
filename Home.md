@@ -25,9 +25,9 @@
 
 
 **Minimum Viable product
-*input box for activity
-*ajax query to sygic for activity
-*console log results of query (results lead with activity entered)**
+input box for activity
+ajax query to sygic for activity
+console log results of query (results lead with activity entered)**
 
 
 
