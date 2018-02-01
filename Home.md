@@ -31,6 +31,13 @@
 
 
 
+Notes on authentication issue
+
+we have one function for create user and login user
+
+need seperate functions for create user and login user
+
+current user is only assigned in the google submit function. 
 
 
 
